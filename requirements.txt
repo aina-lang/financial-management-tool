@@ -3,6 +3,6 @@ gunicorn
 pytz
 sqlparse
 django-widget-tweaks
-mysqlclient
+pymysql
 matplotlib
 numpy
